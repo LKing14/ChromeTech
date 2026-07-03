@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Registro - ChromeTech</title>
+    <link rel="stylesheet" type="text/css" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <div class="navbar">
+        <span class="titulo-tienda">🎮ChromeTech</span>
+        <div class="nav-links">
+            <a href="index.html">Inicio</a>
+            <a href="productos.jsp">Productos</a>
+            <a href="login.html">Iniciar Sesión</a>
+            <a href="registro.html">Registrarse</a>
+        </div>
+    </div>
+
+    <!-- CONTENIDO -->
+    <div class="contenedor">
+
+        <h1>Crear Cuenta</h1>
+
+        <div class="formulario">
+            <form action="registro.jsp" method="post">
+
+                <label for="nombre">Nombre completo:</label>
+				<input type="text" id="nombre" name="nombre" required>
+
+				<label for="email">Correo electrónico:</label>
+				<input type="email" id="email" name="email" required>
+
+                <label for="telefono">Teléfono:</label>
+				<input type="tel" id="telefono" name="telefono"
+       			pattern="[23567][0-9]{3}-?[0-9]{4}"
+       			placeholder="6000-0000"
+       			title="Debe empezar con 2, 3, 5, 6 o 7 y tener 8 dígitos"
+       			required>
+       
+                <label for="pass">Contraseña:</label>
+				<input type="password" id="pass" name="pass"
+       			pattern="(?=.*[A-Z])(?=.*[0-9].*[0-9]).{8,}"
+       			title="Mínimo 8 caracteres, al menos 1 mayúscula y 2 números"
+       			required>
+				<small style="color:#cccccc; display:block; margin-top:-10px; margin-bottom:15px;">
+    			Mínimo 8 caracteres, 1 mayúscula y 2 números.</small>
+
+                <input type="submit" value="Registrarse">
+
+            </form>
+
+            <br>
+            <p>¿Ya tienes cuenta? <a href="login.html" class="enlace">Iniciar Sesión</a></p>
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+        <p>© 2026 ChromeTech - Programación de Software II</p>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Iniciar Sesión - ChromeTech</title>
+    <link rel="stylesheet" type="text/css" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <div class="navbar">
+        <span class="titulo-tienda">🎮ChromeTech</span>
+        <div class="nav-links">
+            <a href="index.html">Inicio</a>
+            <a href="productos.jsp">Productos</a>
+            <a href="login.html">Iniciar Sesión</a>
+            <a href="registro.html">Registrarse</a>
+        </div>
+    </div>
+
+    <!-- CONTENIDO -->
+    <div class="contenedor">
+
+        <h1>Iniciar Sesión</h1>
+
+        <div class="formulario">
+            <form action="login.jsp" method="post">
+
+                <label for="email">Correo electrónico:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="pass">Contraseña:</label>
+                <input type="password" id="pass" name="pass" required>
+
+                <input type="submit" value="Entrar">
+
+            </form>
+
+            <br>
+            <p>¿No tienes cuenta? <a href="registro.html" class="enlace">Regístrate aquí</a></p>
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <div class="footer">
+        <p>© 2026 ChromeTech - Programación de Software II</p>
+    </div>
+
+</body>
+</html>
